@@ -56,7 +56,7 @@ AppRegistry.registerComponent('main', () => App);
 
 ### 4. 用 Exponent XDE 開啟修改後的 React Native 專案
 
-這時就可以打開 Exponent XDE，登入後選擇 Project → Open Project，直接把剛剛的 React Native 專案打開。開啟專案後 Exponent XDE 會自己跑起一個 React Packager，然後給你一個專屬網址可以貼到手機上執行。或是也可以選擇 Publish 把 JS code 打包發佈在 Exponent 平台上給其他人玩。
+這時就可以打開 Exponent XDE，登入後選擇 Project → Open Project，直接把剛剛的 React Native 專案打開。開啟專案後 Exponent XDE 會自己跑起一個 React Packager，然後給你一個專屬網址可以貼到手機上執行。
 
 ### 6. 新的 `.gitignore`
 
@@ -78,3 +78,7 @@ AppRegistry.registerComponent('main', () => App);
 ```
 
 可以參考 [[如何將 Rails App 部署到 Heroku 上]]。
+
+### 8. 完成
+
+這時就可以按下 Publish 把專案打包發佈到 Exponent 平台上給其他人玩了。
